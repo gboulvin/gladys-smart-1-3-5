@@ -1,6 +1,6 @@
 # Smart #1 / #3 / #5
 
-Smart #1, #3, #5 electric vehicles: battery, range, charging, air conditioning
+Smart #1, #3, #5 electric cars: battery, range and charging status
 
 ## Installation
 
@@ -10,11 +10,28 @@ Smart #1, #3, #5 electric vehicles: battery, range, charging, air conditioning
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+Open the **Configuration** tab and enter the e-mail and password of your **Hello Smart** account (Europe). Save, then use **Test the connection**: the integration lists the vehicles of the account.
+
+- **Refresh interval**: how often a vehicle is read (5 minutes minimum, the Smart cloud limits frequent requests).
+- **Low battery threshold**: level (%) under which the _Battery low_ trigger fires.
+
+The credentials are only sent to the Smart cloud, and are never written to the logs.
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+Run a device scan: each vehicle of the account appears as a device (identified by its VIN) with the **battery level**, the **range**, the **charging** and **plugged in** states and the **charging power**. The values are read from the Smart cloud: the car is not reached directly, so the integration needs an Internet connection. They can be used on dashboards, in scenes and in the history charts.
+
+### Scenes and dashboards
+
+**Triggers**: _Charging started_, _Charging finished_ and _Battery low_, with the variables vehicle name, battery level and range.
+
+**Action**: _Refresh a vehicle_ reads the car now and returns the battery level, the range and the charging state.
+
+**Widget**: _Vehicle status_ shows the battery, the range and the charging state of the vehicle chosen in its settings, with a refresh button.
+
+## Limits
+
+This first version is read-only: it does not send commands to the car (air conditioning, locking, starting a charge). It relies on the unofficial Smart cloud API used by the Home Assistant integration [SmartHashtag](https://github.com/DasBasti/SmartHashtag), which can change without notice. A wrong password is not retried automatically, to avoid locking your account.
 
 ## Help
 

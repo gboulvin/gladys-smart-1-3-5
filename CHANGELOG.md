@@ -12,6 +12,16 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Smart #1 / #3 / #5 integration, created from the Gladys JavaScript template.
+- Smart #1 / #3 / #5 integration: one device per vehicle of the Hello Smart account (battery level, range, charging, plugged in, charging power), read from the Smart cloud.
+- Scene triggers `charging_started`, `charging_finished` and `battery_low`, scene action `refresh_vehicle` and dashboard widget `vehicle_status`.
+- Descriptions and texts in English, French, German and Spanish.
+
+### Changed
+
+- `@gladysassistant/integration-sdk` checked against the latest release (0.16.1).
+
+### Removed
+
+- The demo devices, weather provider, scene entries and widget of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-smart-1-3-5/commits/main
