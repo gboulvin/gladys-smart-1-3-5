@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-18
+
 ### Added
 
 - Smart #1 / #3 / #5 integration: one device per vehicle of the Hello Smart account (battery level, range, charging, plugged in, charging power), read from the Smart cloud.
@@ -24,4 +26,5 @@ the notes of the version's GitHub Release.
 
 - The demo devices, weather provider, scene entries and widget of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-smart-1-3-5/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-smart-1-3-5/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-smart-1-3-5/releases/tag/v1.1.0
