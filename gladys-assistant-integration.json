@@ -1,16 +1,18 @@
 {
   "manifest_version": 1,
   "type": "device",
-  "name": "Demo Devices Template",
+  "name": "Smart #1 / #3 / #5",
   "description": {
-    "en": "Starter template showing sensors, a switch, a dimmable light and a smart plug.",
-    "fr": "Template de démarrage : capteurs, interrupteur, lampe variable et prise connectée."
+    "en": "Smart #1, #3, #5 electric vehicles: battery, range, charging, air conditioning",
+    "fr": "Intégration Smart #1 / #3 / #5 pour Gladys Assistant.",
+    "de": "Smart #1 / #3 / #5-Integration für Gladys Assistant.",
+    "es": "Integración de Smart #1 / #3 / #5 para Gladys Assistant."
   },
   "version": "1.0.0",
-  "docker_image": "ghcr.io/gladysassistant/integration-template-js:1.0.0",
+  "docker_image": "ghcr.io/gboulvin/gladys-smart-1-3-5:1.0.0",
   "gladys_version": ">=5.1.0",
-  "cover_image": "https://raw.githubusercontent.com/GladysAssistant/integration-template-js/master/cover.png",
-  "categories": ["lighting", "security", "environment"],
+  "cover_image": "https://raw.githubusercontent.com/gboulvin/gladys-smart-1-3-5/main/cover.png",
+  "categories": ["energy"],
   "transports": ["local", "cloud"],
   "config_schema": [
     {
